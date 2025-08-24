@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayesha Boutique - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ayesha Boutique</h1>
+    <nav>
+      <a href="index.html">होम</a>
+      <a href="about.html">हमारे बारे में</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>स्वागत है Ayesha Boutique में</h2>
+    <p>नई फैशन, नए डिजाइन और बेहतरीन क्वालिटी – सब एक ही जगह!</p>
+  </section>
+
+  <section class="offers">
+    <h2>आज का ऑफ़र</h2>
+    <p>सभी कपड़ों पर 20% की छूट 🎉</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ayesha Boutique</p>
+  </footer>
+</body>
+</html>
